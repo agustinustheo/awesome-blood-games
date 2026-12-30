@@ -1,0 +1,25 @@
+{
+  "slug": "gtad-vice-bastion",
+  "title": "GTAD: VICE BASTION",
+  "summary": "Tower defense in a 3x3 city block: build turrets, hijack and drive cars, survive raid waves; the game ends when the vault falls.",
+  "kind": "blood",
+  "genre": "strategy",
+  "author": "RickUsingGitHub",
+  "repo": "RickUsingGitHub/BloodGTAD",
+  "commit": "85890eb6940ad99034bacdbb467d86b57ad48fff",
+  "reviewed": "2026-12-30",
+  "play": "https://rickusinggithub.github.io/BloodGTAD/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": false,
+  "controls": "WASD or arrows move, Space or LMB fire, E/F hijack, 1-4 build turrets, U upgrade, V camera, N send wave, P pause, R restart.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

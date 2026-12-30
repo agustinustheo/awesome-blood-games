@@ -1,0 +1,25 @@
+{
+  "slug": "hurry-hard",
+  "title": "Hurry Hard",
+  "summary": "Throw and sweep curling stones down an eleven-kilometre frozen fjord in a campaign with an ending and a village to rebuild.",
+  "kind": "blood",
+  "genre": "sports",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/hurry-hard",
+  "commit": "5cc3f00db359cb6b83e28baa59799d280ae9a4aa",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/hurry-hard/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Mouse: hold to throw, release on the green, move to sweep. Touch: press and hold, rub the ice. Keyboard: Space and A D. Gamepad: A and left stick.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

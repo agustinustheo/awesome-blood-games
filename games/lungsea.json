@@ -1,0 +1,25 @@
+{
+  "slug": "lungsea",
+  "title": "Lungsea",
+  "summary": "Pilot a one-person bathysphere through a flooded island, growing oxygen reefs under air, winch and surge limits, to an ending.",
+  "kind": "blood",
+  "genre": "adventure",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/lungsea",
+  "commit": "8497c0cbf3cf48434a881cd63b78d6d913aa8476",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/lungsea/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "Original media CC BY 4.0 and fonts SIL OFL, per README; illustrations and sound made with OpenAI tools",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrows steer, Space or E reels, Shift surges, Esc or P pauses; mouse, touch and gamepad supported",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

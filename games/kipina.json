@@ -1,0 +1,25 @@
+{
+  "slug": "kipina",
+  "title": "Kipina",
+  "summary": "Comic-book metroidvania: a robot fox crosses a dark starship, sparking lamps to mend itself on the way.",
+  "kind": "blood",
+  "genre": "platformer",
+  "author": "mkorpela",
+  "repo": "mkorpela/kipina",
+  "commit": "58d78d8d0ff40906996ed1b6914558d5980b4ffb",
+  "reviewed": "2026-12-30",
+  "play": "https://pabot.org/kipina/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrows or A and D walk; Space or Z jumps; X or J swipes; C or Shift dashes; E or F sparks; M map; Esc pauses",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "heckswarm-10x",
+  "title": "HECKSWARM 10X",
+  "summary": "DOOM-styled Vampire Survivors-like: a rocket launcher and upgrades against a horde, with a death screen that restarts the run.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "escherize",
+  "repo": "escherize/heckswarm",
+  "commit": "e2e37ea290bd3d2312a419aee14fef3647a34619",
+  "reviewed": "2026-12-30",
+  "play": "https://escherize.com/heckswarm/",
+  "platforms": [
+    "browser",
+    "macos"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": false,
+  "controls": "WASD or arrows to move, mouse to aim, Space or Shift to dash, 1-3 or click to pick upgrades, P or Esc to pause.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

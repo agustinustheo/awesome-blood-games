@@ -1,0 +1,25 @@
+{
+  "slug": "longtail",
+  "title": "Longtail",
+  "summary": "Browser flight game: steer a dragon down a river, collect gems to grow its tail, dodge thorns. Has a leaderboard.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "WarFox",
+  "repo": "WarFox/longtail",
+  "commit": "8f7db6bf0828432a4bc3cf05fef136a256c275e3",
+  "reviewed": "2026-12-30",
+  "play": "https://longtail.warfox.workers.dev",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "AGPL-3.0-only",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse, touch, arrows or WASD to steer; Surge button; Fly or Daily flight from the title.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

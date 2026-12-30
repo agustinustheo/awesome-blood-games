@@ -1,0 +1,25 @@
+{
+  "slug": "last-hearth",
+  "title": "LAST HEARTH",
+  "summary": "Co-op zombie survival RPG in Blood: scavenge by day, defend the hearth by night. Pre-rendered 3D look, browser or Linux build.",
+  "kind": "blood",
+  "genre": "survival",
+  "author": "adhupraba",
+  "repo": "adhupraba/last-hearth",
+  "commit": "e70e03875123cccbd860bac95638e8e99b6234aa",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "linux"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": null,
+  "assets": "not stated; README says the audio is synthesized (game/assets/audio/*.wav)",
+  "fanMade": false,
+  "ai": false,
+  "controls": "LMB walk or fire, Q class ability, E interact, Space dodge, 1-6 build, R ready up",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "ghosthold",
+  "title": "Ghosthold",
+  "summary": "First-person raycaster in a ghost ship's hold: find five cursed coins, banish ghosts with a flintlock, and escape through the hatch.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "drunk-kraken",
+  "repo": "drunk-kraken/ghosthold",
+  "commit": "426f8847b4dde33a8f0913483445b2dce7a8a280",
+  "reviewed": "2026-12-30",
+  "play": "https://drunk-kraken.github.io/ghosthold/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "MIT for code. Outfit font under SIL OFL, shipped with its license text.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrows move; mouse or Q/E look; click, Space or F fire; Shift sprints; 1-4 change sight; R restarts. Touch: left stick, drag to look, Fire button.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "the-light-was-on",
+  "title": "The light was on",
+  "summary": "Puzzle: fly a moth between lit bulbs, burning each one out, to reach the door across 60 nights.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "natevick",
+  "repo": "natevick/the-light-was-on",
+  "commit": "0866dae514c81c69e44e181210a87c9e98876f50",
+  "reviewed": "2026-12-30",
+  "play": "https://natevick.com/blood/the-light-was-on/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Tap or click a lit bulb, arrow keys or swipe to fly, z to undo.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

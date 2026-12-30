@@ -1,0 +1,26 @@
+{
+  "slug": "qooked",
+  "title": "Qooked",
+  "summary": "Quake (1996) ported to Blood, with ray-traced light, a chainsaw, network play and a faster ULTRAQOOKED mode.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "donpimponnousacondom-afk",
+  "repo": "donpimponnousacondom-afk/qooked",
+  "commit": "9f0d9c2a09df71d148acce87879a37fc00025741",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "linux",
+    "windows"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "GPL-2.0",
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": true,
+  "controls": "WASD move and look with the mouse, left click attack, space jump, 1 chainsaw, F6 and F9 quick save and load, Esc menu.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

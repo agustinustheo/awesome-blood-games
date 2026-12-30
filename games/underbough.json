@@ -1,0 +1,27 @@
+{
+  "slug": "underbough",
+  "title": "Underbough",
+  "summary": "Roll a ceramic ball down forest trails in endless rides, time trials and daily courses across 17 biomes.",
+  "kind": "blood",
+  "genre": "racing",
+  "author": "SoraShiunin",
+  "repo": "SoraShiunin/Underbough",
+  "commit": "b683e537357d6a0b4c5363e9bebe4e0f9946ff1c",
+  "reviewed": "2026-12-30",
+  "play": "https://underbough.safirey.com/",
+  "platforms": [
+    "browser",
+    "windows",
+    "android"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "A/D or arrow keys steer, hold W to speed up, Escape or P pauses, drag or tap on touch",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

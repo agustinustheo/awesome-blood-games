@@ -1,0 +1,25 @@
+{
+  "slug": "bloodcade",
+  "title": "bloodcade",
+  "summary": "Eight small arcade games played inside a body (snake, falling blocks, brick breaker and more), on one offline page.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "MiraBuildsAI",
+  "repo": "MiraBuildsAI/bloodcade",
+  "commit": "cb38be2eb81fb7d50eebe90806c18de3f2ee3e9f",
+  "reviewed": "2026-12-30",
+  "play": "https://bloodcade.pages.dev",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "LicenseRef-MITNC-1.0",
+  "assets": "Authors' own pictures, letters, sounds and tunes (README). Code under MITNC-1.0.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Per game: arrows or WASD, Space, mouse, phone swipe or pad; gamepad supported (README table).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

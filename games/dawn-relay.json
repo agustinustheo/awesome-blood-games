@@ -1,0 +1,26 @@
+{
+  "slug": "dawn-relay",
+  "title": "Dawn Relay",
+  "summary": "Squad shooter and colony defense: steer through upgrade gates, hold the road and build a colony.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "megatih",
+  "repo": "megatih/dawn-relay",
+  "commit": "c8fa625f05cdf1903bd1f11ed16c55b9528d7b53",
+  "reviewed": "2026-12-30",
+  "play": "https://megatih.synology.me/dawnrelay/",
+  "platforms": [
+    "macos",
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "MIT for code and original assets, including the music, icon and model bank (LICENSE, THIRD_PARTY_NOTICES.md).",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Mouse, A/D or arrows steer, Q changes target, E heavy weapon, Space pulse, Esc pause; the live page also lists touch.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

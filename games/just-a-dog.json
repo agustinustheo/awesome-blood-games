@@ -1,0 +1,25 @@
+{
+  "slug": "just-a-dog",
+  "title": "Just a Dog",
+  "summary": "Twist balloon rings into a three-headed dog with two gloves and keep it standing. A single-player balloon puzzle.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/just-a-dog",
+  "commit": "451e6088aa284551fc16abca53838675ae7b923d",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/just-a-dog/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Mouse or keyboard: aim, pinch and roll with A, D, W, S, Space to pump, R to release. Touch: taps and buttons. Standard gamepad.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

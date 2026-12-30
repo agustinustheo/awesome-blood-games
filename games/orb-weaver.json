@@ -1,0 +1,25 @@
+{
+  "slug": "orb-weaver",
+  "title": "Orb-weaver",
+  "summary": "Spider life sim: build webs before dawn, hunt prey through the day and hide from predators. A two-player web duel is also included.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "blittle",
+  "repo": "blittle/orb-weaver",
+  "commit": "334f4dde25495f7595ce77c450df723fd06dcf29",
+  "reviewed": "2026-12-30",
+  "play": "https://blittle.github.io/orb-weaver/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "Sounds CC0 or NPS public domain (SOURCES.md); no license for the code",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Click where the spider should go, Space drops her on her line, M mutes",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

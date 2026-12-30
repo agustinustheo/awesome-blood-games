@@ -1,0 +1,25 @@
+{
+  "slug": "blood-royale",
+  "title": "Blood Royale",
+  "summary": "Battle royale in Hell for one player or hundreds: kill demons and beasts, drink their blood to rise in rank, and try to become a god.",
+  "kind": "blood",
+  "genre": "action",
+  "author": "luiscleto",
+  "repo": "luiscleto/bloodroyale",
+  "commit": "5f6914897a3b5f0f72015671b6e544bf10a09349",
+  "reviewed": "2026-12-30",
+  "play": "https://cleto.dev/bloodroyale/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse attacks; right click for blood waves; E leaps and slams; Enter or T opens chat",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

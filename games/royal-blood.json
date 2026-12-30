@@ -1,0 +1,25 @@
+{
+  "slug": "royal-blood",
+  "title": "royal blood",
+  "summary": "Chess against a friend, Stockfish, a random bot or a coding agent, with clocks, draws and saved PGN games.",
+  "kind": "blood",
+  "genre": "board",
+  "author": "estridell",
+  "repo": "estridell/royal-blood",
+  "commit": "3871535b257dc5286f8e5ac7e65156f3e11effcf",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "linux"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "LicenseRef-MITNC-1.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Click pieces and menu; arrow keys review moves; M toggles sound; resign and request-draw buttons",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

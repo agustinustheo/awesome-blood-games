@@ -1,0 +1,25 @@
+{
+  "slug": "vitriol",
+  "title": "Vitriol",
+  "summary": "A ten-minute survivor game: move and aim through a crowd of oil creatures, pick upgrades on level-up, and beat the Vessel boss.",
+  "kind": "blood",
+  "genre": "survival",
+  "author": "emnetu",
+  "repo": "emnetu/vitriol",
+  "commit": "280983168918d4499565763572f14fe7d3d7aa08",
+  "reviewed": "2026-12-30",
+  "play": "https://emnetu.github.io/vitriol/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrow keys to move, mouse to aim, 1 2 3 to pick upgrades, Esc to pause.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

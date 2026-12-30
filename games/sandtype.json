@@ -1,0 +1,25 @@
+{
+  "slug": "sandtype",
+  "title": "Sandtype",
+  "summary": "Desert typing game: each keystroke is a footstep. Cross the dunes quietly, or summon the worm with a rhythm, before time runs out.",
+  "kind": "blood",
+  "genre": "rhythm",
+  "author": "fedeya",
+  "repo": "fedeya/sandtype",
+  "commit": "75fa7a1fd32bfb32967285d92e3474c6a729ca4f",
+  "reviewed": "2026-12-30",
+  "play": "https://sandtype.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Type the words; Esc pauses or skips an attack; Tab then Enter restarts; F2 toggles immersive mode.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

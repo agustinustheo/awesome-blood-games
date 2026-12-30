@@ -1,0 +1,25 @@
+{
+  "slug": "bloody-santa",
+  "title": "Bloody Santa",
+  "summary": "3D sled game: Santa races three elves over the roofs to eight chimneys while reindeer charge.",
+  "kind": "blood",
+  "genre": "action",
+  "author": "nathanqueme",
+  "repo": "nathanqueme/bloody-santa",
+  "commit": "14f8c7ad0c60ff5e4123df754e084ec4bb7351d8",
+  "reviewed": "2026-12-30",
+  "play": "https://bloody-santa.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "MIT for code; Mutopia score CC0; Santa's voice is AI-made with ElevenLabs (README).",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Left and right arrows steer, Up or Space jump, R restarts, M sound, N music; phone stick and button.",
+  "notice": "Collects usage statistics",
+  "ours": false,
+  "image": null
+}

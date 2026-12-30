@@ -1,0 +1,25 @@
+{
+  "slug": "hemo-webville-dev",
+  "title": "Hemo",
+  "summary": "2D browser platformer: a drop of blood travels the body, rescuing cells and collecting oxygen through six stages with bosses.",
+  "kind": "blood",
+  "genre": "platformer",
+  "author": "webville-dev",
+  "repo": "webville-dev/hemo",
+  "commit": "7c4eef7d5dbb37a75adb3e3e993eb0641d2ef415",
+  "reviewed": "2026-12-30",
+  "play": "https://hemo.webville.dev",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Arrows or A and D to move; Space, Up, W or Z to jump; Down, S, X or Shift to squeeze; P or Esc to pause; R to restart.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

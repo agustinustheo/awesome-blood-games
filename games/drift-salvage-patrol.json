@@ -1,0 +1,25 @@
+{
+  "slug": "drift-salvage-patrol",
+  "title": "Drift: Salvage Patrol",
+  "summary": "Terminal arcade shooter: steer, fire at drone waves, dodge missiles and collect shields. Win by clearing five waves.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "Jesster58",
+  "repo": "Jesster58/drift",
+  "commit": "a3da89dbcef493707d8dc0700860f0c6aa821c4b",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "linux"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "A/D or left/right steer, Space fires, F toggles auto-fire, P pauses, N steps one tick, Enter launches, R restarts, Q quits",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

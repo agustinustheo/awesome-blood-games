@@ -1,0 +1,25 @@
+{
+  "slug": "dawn-pending",
+  "title": "Dawn Pending",
+  "summary": "Climbing game: roll a brass sun wheel up a sleeping city. Falls send the streets back to sleep.",
+  "kind": "blood",
+  "genre": "platformer",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/dawn-pending",
+  "commit": "b53454843d7655814fe3a50af97b5c333a96c578",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/dawn-pending/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "A/D or arrows roll and turn, Space extends the rays; mouse, touch and gamepad",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

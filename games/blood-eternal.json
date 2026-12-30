@@ -1,0 +1,25 @@
+{
+  "slug": "blood-eternal",
+  "title": "Blood Eternal",
+  "summary": "Shooter in a white arena under an eclipse: break statues, survive waves and beat the Mother of the Hall.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "seymurglv",
+  "repo": "seymurglv/blood-eternal",
+  "commit": "17ba54bcb808f9440a3a112ac791217a0d83eba0",
+  "reviewed": "2026-12-30",
+  "play": "https://blood-eternal.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD move, Space jumps twice, Shift dashes, left mouse fires, R throws a blood thread, 1 to 7 pick weapons",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "bloodsweeper-olegpust",
+  "title": "Bloodsweeper",
+  "summary": "Minesweeper in a native window: beginner, intermediate, expert and custom boards, with win or loss and saved best times.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "olegpust",
+  "repo": "olegpust/bloodsweeper",
+  "commit": "865e0a3b77c5fd578d5be39301fc349add4b09a8",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "windows",
+    "linux",
+    "macos"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Left click reveals, right click flags, chord with both buttons or middle click, R/Space/F2 restart, 1/2/3 presets.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

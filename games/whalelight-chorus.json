@@ -1,0 +1,25 @@
+{
+  "slug": "whalelight-chorus",
+  "title": "Whalelight Chorus",
+  "summary": "Musical incremental game: place coral voices, tune duets and grow a reef toward a story ending, with 96 upgrades.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/whalelight-chorus",
+  "commit": "4f6ad6e016543ccde5e2c7db9a24619e300d4704",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/whalelight-chorus/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Tap or click, Space or Enter to confirm, arrows and 1 to 4 for tools, C for chorus, Escape to pause. Gamepad supported.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

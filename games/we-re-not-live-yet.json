@@ -1,0 +1,25 @@
+{
+  "slug": "we-re-not-live-yet",
+  "title": "We're Not Live Yet",
+  "summary": "Domino puzzle: lift 18 safety gates without a spill, then push the gold tile live on air. Best clean time is tracked.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/were-not-live-yet",
+  "commit": "1b50d8acb3fef3abfe481f8e4b94f1b97a9acb1b",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/were-not-live-yet/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse hold and drag. Touch trace. Keyboard arrows, Enter and Space. Gamepad D-pad and A.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

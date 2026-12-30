@@ -1,0 +1,25 @@
+{
+  "slug": "tamagochi",
+  "title": "Tamagochi",
+  "summary": "Virtual pet in a window: feed, play, sleep and clean it, play three mini-games, and save progress to a local file.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "Miskoto",
+  "repo": "Miskoto/tamagochi",
+  "commit": "652ae81eff328f0540d6baa5cbfc79bedca1d53c",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "windows"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrow keys or A and D pick a bottom button, Z, Enter or Space confirm, X or Esc go back, F1 or H for help, L switches language.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

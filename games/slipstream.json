@@ -1,0 +1,25 @@
+{
+  "slug": "slipstream",
+  "title": "Slipstream",
+  "summary": "Fly a spaceship through 24 gates past rocks with five shields. Lose one per missed gate or rock, win at the last gate.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "TheOrcDev",
+  "repo": "TheOrcDev/slipstream",
+  "commit": "6b86b1c2195288c9430f3bf8ffd216a9e337c8b6",
+  "reviewed": "2026-12-30",
+  "play": "https://slipstream-e625f9daf0.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT OR Apache-2.0",
+  "assets": "Ship, gates and rocks made with Bloodshot; surfaces and music by scripts.",
+  "fanMade": false,
+  "ai": true,
+  "controls": "WASD or arrows steer; Space held boosts; R restarts",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "hell-house",
+  "title": "Hell House",
+  "summary": "First-person horror in a browser: your sister calls, and a thing hunts you through the house.",
+  "kind": "blood",
+  "genre": "horror",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/hell-house",
+  "commit": "6b64d9b7a18f21adcd2cb9724d3eeaca9ebfbc3f",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/hell-house/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD to walk, mouse to look, E to interact, Shift to run, C to crouch; gamepad and touch too",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

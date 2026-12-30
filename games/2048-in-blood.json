@@ -1,0 +1,25 @@
+{
+  "slug": "2048-in-blood",
+  "title": "2048 in Blood",
+  "summary": "Slide and merge numbered tiles toward 2048 on boards from 3x3 to 1000x1000, with undo, seeds and an optional solver.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "Neyu703",
+  "repo": "Neyu703/blood-2048",
+  "commit": "ef8fcf70eb1856bb757fc5cf61888d26a70c36b7",
+  "reviewed": "2026-12-30",
+  "play": "https://neyu703.github.io/blood-2048/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Swipe, arrow keys or WASD. R new game, U undo, P solver, B size and seed dialog.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

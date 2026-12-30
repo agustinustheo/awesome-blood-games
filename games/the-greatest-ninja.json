@@ -1,0 +1,25 @@
+{
+  "slug": "the-greatest-ninja",
+  "title": "The Greatest Ninja",
+  "summary": "2D ninja duel game in Blood: best-of-three rounds, belts, score, global top 100 leaderboard and a WebSocket duel mode.",
+  "kind": "blood",
+  "genre": "action",
+  "author": "sorenjuul",
+  "repo": "sorenjuul/greatest-ninja",
+  "commit": "6c629fdfe82d39f1332b00093c247eb9a6ba1a2e",
+  "reviewed": "2026-12-30",
+  "play": "https://the.greatest.ninja",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard (keydown and keyup handled); key list is in the README, not fully read.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

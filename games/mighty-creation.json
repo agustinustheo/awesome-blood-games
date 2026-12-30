@@ -1,0 +1,25 @@
+{
+  "slug": "mighty-creation",
+  "title": "Mighty Creation",
+  "summary": "Smash two things together to craft new things and grow a 3D toy island with people, towns and eras.",
+  "kind": "blood",
+  "genre": "sandbox",
+  "author": "TheOrcDev",
+  "repo": "TheOrcDev/mighty-creation",
+  "commit": "f4c4d54e7f7daf9a0d6370b2dda8b0788dfd151e",
+  "reviewed": "2026-12-30",
+  "play": "https://mighty-creation.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "MIT, covering code, models, sounds and logo (README)",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Pointer and touch to pick and smash things; arrow keys to browse, Enter to take, Backspace to put back.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

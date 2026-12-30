@@ -1,0 +1,25 @@
+{
+  "slug": "prism-bastion",
+  "title": "PRISM BASTION",
+  "summary": "Tower defense on a BFS-routed field: place five tower types, survive 20 waves and endless mode, lose when lives run out.",
+  "kind": "blood",
+  "genre": "strategy",
+  "author": "RickUsingGitHub",
+  "repo": "RickUsingGitHub/BloodTower",
+  "commit": "5e59382266ca5a5e3028996a6250e2eab37a6bcf",
+  "reviewed": "2026-12-30",
+  "play": "https://rickusinggithub.github.io/BloodTower/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse hover and click to place or inspect towers; 1-5 select, U upgrade, T aim, S sell, W send wave, Space overclock, F speed, P pause, R restart.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "fanren-xiuxian-3d",
+  "title": "Fanren Xiuxian 3D",
+  "summary": "Xianxia action-cultivation game with boss fights, dungeons and browser-to-browser sword duels.",
+  "kind": "blood",
+  "genre": "action",
+  "author": "jspantheonlab",
+  "repo": "jspantheonlab/fanren-xiuxian-3d",
+  "commit": "8ae669c2176efedefb1d70092a9e9a75405e8e45",
+  "reviewed": "2026-12-30",
+  "play": "https://jspantheonlab.github.io/fanren-xiuxian-3d/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": null,
+  "assets": "No LICENSE file. VRM bases are CC0 (web/assets/models/CREDITS.md). README says the cutscenes and trailer were made with the author's Bloodshot studio.",
+  "fanMade": true,
+  "ai": false,
+  "controls": "Keyboard (keydown handler in web/main.js), touch and mobile HUD, P2P duel and co-op over WebRTC.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

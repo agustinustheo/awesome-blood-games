@@ -1,0 +1,25 @@
+{
+  "slug": "one-small-notch",
+  "title": "One Small Notch",
+  "summary": "Incremental water game: drag a spade across a dam, let erosion steer the water through clay terraces, buy upgrades and play to a finale.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/one-small-notch",
+  "commit": "4d5a4777922cbb3d454b002b21652be3c7d32428",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/one-small-notch/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "Original pictures, sound, voices, story and video are CC BY 4.0 (CREDITS.md)",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Drag across the dam to dig, arrows and Space on keyboard, touch, mouse and gamepad supported",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

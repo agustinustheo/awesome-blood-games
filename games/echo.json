@@ -1,0 +1,26 @@
+{
+  "slug": "echo",
+  "title": "Echo",
+  "summary": "A stealth puzzle in the dark: you see only the sounds you make, sneak past blind monsters, and find the lost voice to open the exit.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "arturo-source",
+  "repo": "arturo-source/echo-game",
+  "commit": "8acfcd1ea2d4c10219f3e09cd0093502b518f5a0",
+  "reviewed": "2026-12-30",
+  "play": "https://arturo-source.github.io/echo-game/",
+  "platforms": [
+    "browser",
+    "linux"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "Bitmap font from Adafruit GFX (BSD); no other asset license stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrows walk, Shift sneak, Space whistle, click to throw, E throw facing, L language",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

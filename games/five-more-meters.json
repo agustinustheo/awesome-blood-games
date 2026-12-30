@@ -1,0 +1,25 @@
+{
+  "slug": "five-more-meters",
+  "title": "Five More Meters",
+  "summary": "Steer a spring-steel tape measure over books and a mug onto a red alarm bar before you have to get up.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/five-more-meters",
+  "commit": "958224d8096e1ec89e4af2b6f519991f12644c75",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/five-more-meters/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Mouse: move vertically, hold left to feed, hold right to brake. Keyboard arrows or W S, Space, Shift. Touch dial and buttons. Gamepad stick and A or B.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

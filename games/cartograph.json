@@ -1,0 +1,28 @@
+{
+  "slug": "cartograph",
+  "title": "Cartograph",
+  "summary": "Turn-based sailing and trading game: carry cargo between seven pixel-art islands, light three lighthouses and reach home before the fog.",
+  "kind": "blood",
+  "genre": "strategy",
+  "author": "OneNoted",
+  "repo": "OneNoted/blood-cartograph",
+  "commit": "4ac56111f5e09085d50f9656f0a4092f0a2b0415",
+  "reviewed": "2026-12-30",
+  "play": "https://onenoted.github.io/blood-cartograph/",
+  "platforms": [
+    "browser",
+    "macos",
+    "linux",
+    "terminal"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "One order per turn by key or click; the first voyage is a lesson that points at each next button",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "destroy-your-company-speedrun-simulator",
+  "title": "Destroy your company Speedrun Simulator",
+  "summary": "Parody browser speedrun: run a fictional AI startup from launch to collapse, with Tutorial, Any% and 100% categories and splits.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "derbaderbin",
+  "repo": "derbaderbin/destroy-your-company-speedrun-simulator",
+  "commit": "c92d2898a4500568e077885a6a722b3fb54c5e93",
+  "reviewed": "2026-12-30",
+  "play": "https://derbaderbin.github.io/destroy-your-company-speedrun-simulator/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": null,
+  "assets": "Not stated; no LICENSE file in the repo.",
+  "fanMade": true,
+  "ai": false,
+  "controls": "Click or tap a category; 1 or Enter starts Tutorial, 2 Any%, 3 100%; A to D pick choices; Space uses a skill; R resets; M mute; Esc returns to the title.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

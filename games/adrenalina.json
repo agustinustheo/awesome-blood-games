@@ -1,0 +1,25 @@
+{
+  "slug": "adrenalina",
+  "title": "adrenalina",
+  "summary": "Windows FPS aim trainer with timed scenarios, hit scoring, accuracy stats and session history.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "gek0v",
+  "repo": "gek0v/adrenalina",
+  "commit": "3344508e8d28e192ecc093683e6bc4928c3fd391",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "windows"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Space or LMB starts a round and shoots; ESC opens settings; R restarts; F3 cycles scenario",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "hold-my-beer",
+  "title": "Hold My Beer",
+  "summary": "A VR or desktop physics party game: keep a drink from spilling while pretzels, zombies and the end of the universe get in the way.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/hold-my-beer",
+  "commit": "f5f5b2814d4716c207aa4ab9b32e70401ad6ba0e",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/hold-my-beer/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Desktop: drag or arrow keys, Space guard, Shift rail, E action. Phone: on-screen buttons. Headset: hands and controllers.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "games-sky-post-and-night-toys",
+  "title": "Games (Sky Post and Night Toys)",
+  "summary": "Two small games: Sky Post, a two-player rope platformer, and Night Toys, a puzzle game for children.",
+  "kind": "blood",
+  "genre": "platformer",
+  "author": "mariomka",
+  "repo": "mariomka/games",
+  "commit": "8381ec49c0d4941cb86c018791e4ccbbdde6bc75",
+  "reviewed": "2026-12-30",
+  "play": "https://mariomka.github.io/games/",
+  "platforms": [
+    "browser",
+    "macos"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Walk with WASD or arrows; Space or Return jumps; gamepad supported; one pair of keys per player",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

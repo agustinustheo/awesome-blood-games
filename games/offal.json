@@ -1,0 +1,25 @@
+{
+  "slug": "offal",
+  "title": "Offal",
+  "summary": "Browser roguelike: dash and fight to fill altars and beat the boss on three floors.",
+  "kind": "blood",
+  "genre": "roguelike",
+  "author": "Kaloszer",
+  "repo": "Kaloszer/offal",
+  "commit": "bd05cf22ac11c044264f07f20d17cf6247d7de0f",
+  "reviewed": "2026-12-30",
+  "play": "https://offal.seb-wiszowaty.workers.dev",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrows to move, Space or Shift to dash, 1 to 3 to pick cards, R to reroll, Esc or P to pause. Gamepad works per README.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

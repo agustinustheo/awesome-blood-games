@@ -1,0 +1,25 @@
+{
+  "slug": "starbell-foundry",
+  "title": "Starbell Foundry",
+  "summary": "Pinball adventure: launch stars into bumpers, buy machine parts and forge bells to open six districts and an ending.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/starbell-foundry",
+  "commit": "6500302378d5ad36a1b3d2b6357fd6fe16e2e95a",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/starbell-foundry/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Keyboard arrows, space, C, W, B; mouse or touch; standard gamepad supported.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

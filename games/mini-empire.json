@@ -1,0 +1,25 @@
+{
+  "slug": "mini-empire",
+  "title": "Mini Empire",
+  "summary": "Real-time strategy against the computer: gather, train, build and attack; the first town center to fall loses.",
+  "kind": "blood",
+  "genre": "strategy",
+  "author": "z-korp",
+  "repo": "z-korp/mini-empire",
+  "commit": "c5b90c6fb5ea5467300253083a33882eb97c079f",
+  "reviewed": "2026-12-30",
+  "play": "https://mini-empire.pages.dev",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse click or drag to select, right-click to move, gather or attack; keys V, S, A, C, U to train, H and B to build.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

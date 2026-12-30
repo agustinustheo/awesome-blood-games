@@ -1,0 +1,25 @@
+{
+  "slug": "interior-designer-vr",
+  "title": "Interior Designer VR",
+  "summary": "Renovate client rooms in WebXR or a browser: meet clients, keep to budget and deadlines, and get a scored result and fee.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/interior-designer-vr",
+  "commit": "ddc4d2aaba9d95736f31c2202337d245ec9be8d3",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/interior-designer-vr/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WebXR controllers (stick walk, teleport) or bare hands in headset. Flat-screen controls in web/src/controls.js.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

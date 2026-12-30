@@ -1,0 +1,25 @@
+{
+  "slug": "mechanic-vr",
+  "title": "Mechanic VR",
+  "summary": "Run a car repair shop in Blood XR: diagnose faults, swap parts, pass road and dyno tests and race a ghost car in career or challenge modes.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/mechanic-vr",
+  "commit": "1fcdd1de3d80528554c9109d0421ad6e0c94b844",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/mechanic-vr/play.html",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse drag and scroll on desktop, drag, pinch and tap on phones, WebXR headsets supported",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

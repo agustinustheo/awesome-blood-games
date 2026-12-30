@@ -1,0 +1,25 @@
+{
+  "slug": "every-color-overboard",
+  "title": "Every Color Overboard",
+  "summary": "Paint marbled ink on a canal city, then sell and dress its walls in an incremental game with a story ending.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/every-color-overboard",
+  "commit": "22f22e1298d36242c41e747cf8f7707c187d6b12",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/every-color-overboard/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Click or tap to drop ink, drag to comb, blue button to lift the paper. Arrows and Space, Enter, or a gamepad.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

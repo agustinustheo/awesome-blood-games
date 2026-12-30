@@ -1,0 +1,25 @@
+{
+  "slug": "blood-chess-3d",
+  "title": "Blood Chess 3D",
+  "summary": "Chess against a computer opponent in 3D; click or drag to move, checkmate and draw states end the game.",
+  "kind": "blood",
+  "genre": "board",
+  "author": "robotel-limited",
+  "repo": "robotel-limited/blood-chess",
+  "commit": "48d5b1598d3d254ec832edd0189706e7cc9131a6",
+  "reviewed": "2026-12-30",
+  "play": "https://chess.robotel.top",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Click a piece to see legal moves, then click a highlighted square; drag to rotate, scroll to zoom; Undo, Replay and New game buttons; computer level select.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

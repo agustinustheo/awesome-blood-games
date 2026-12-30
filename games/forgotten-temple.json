@@ -1,0 +1,25 @@
+{
+  "slug": "forgotten-temple",
+  "title": "Forgotten Temple",
+  "summary": "Fight alien waves in ruins, take gems for levels and new weapons, and survive as long as health lasts.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "anything-that-has-blood",
+  "repo": "anything-that-has-blood/bloodbit",
+  "commit": "731023431161d8c37ab067c69bce9835f842c298",
+  "reviewed": "2026-12-30",
+  "play": "https://anything-that-has-blood.github.io/bloodbit/temple/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "CC0 and CC-BY, credited per model in examples/temple/CREDITS.txt",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Space or left mouse fires, V changes the camera; movement keys were not read.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

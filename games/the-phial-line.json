@@ -1,0 +1,25 @@
+{
+  "slug": "the-phial-line",
+  "title": "The Phial Line",
+  "summary": "Throw potion bottles at a train of phials on a wizard's desk. Burst three alike, clear the train before the cauldron.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "TheOrcDev",
+  "repo": "TheOrcDev/phial-line",
+  "commit": "b211e985a722671291d76cd8f453e93ae9acb6b9",
+  "reviewed": "2026-12-30",
+  "play": "https://phial-line-f8921b122f.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT OR Apache-2.0",
+  "assets": "Models, sounds and music are made in code or with the Bloodshot tool; CREDITS.md lists which.",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Mouse aims; click, Space or Enter throws; S swaps bottles; P pauses; R restarts",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

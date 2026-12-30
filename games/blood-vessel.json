@@ -1,0 +1,25 @@
+{
+  "slug": "blood-vessel",
+  "title": "Blood Vessel",
+  "summary": "Steer a bone pirate ship over a sea of blood: hunt pearls by night, dodge gray sails by day, and reach the end of Act I.",
+  "kind": "blood",
+  "genre": "adventure",
+  "author": "johnafarmer",
+  "repo": "johnafarmer/blood-vessel",
+  "commit": "7c7b6110c5c6324048b11c9e43b1b7aa288d9ea4",
+  "reviewed": "2026-12-30",
+  "play": "https://blood-vessel.johnf.work/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "A and D steer, W and S for sail, drag to look, F or click to harpoon, C to dive, Space to rise, P or Esc to pause.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

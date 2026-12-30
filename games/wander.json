@@ -1,0 +1,26 @@
+{
+  "slug": "wander",
+  "title": "Wander",
+  "summary": "Explore seeded 8-bit islands, fight husks and guardians, and bring five hidden relics home to restart the year.",
+  "kind": "blood",
+  "genre": "adventure",
+  "author": "pjtf93",
+  "repo": "pjtf93/wander",
+  "commit": "c5ccda3c6a595e86225f75172ddae4b810751258",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "macos",
+    "linux"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrows or WASD walk, X or K strike, C or L roll, Space or Enter talk, M map, Esc closes or quits.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

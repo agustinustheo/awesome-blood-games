@@ -1,0 +1,25 @@
+{
+  "slug": "blood-beats",
+  "title": "Blood Beats",
+  "summary": "Browser rhythm game with a new generated song each play: four lanes, health and score, a daily shared song, and a top-ten board per song.",
+  "kind": "blood",
+  "genre": "rhythm",
+  "author": "robedge",
+  "repo": "robedge/blood-beats",
+  "commit": "de5028417435c11a4c3520bfc6b271dfc918437c",
+  "reviewed": "2026-12-30",
+  "play": "https://blood-beats.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "D F J K or arrow keys hit the four lanes; Enter plays; taps or slides on a phone",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

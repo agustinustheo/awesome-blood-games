@@ -1,0 +1,25 @@
+{
+  "slug": "blood-brick",
+  "title": "blood-brick",
+  "summary": "Brick breaker: seventeen levels, power-ups, score multiplier. Bricks are jelly and bleed.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "andynu",
+  "repo": "andynu/blood-brick",
+  "commit": "04df123213f404cd345f40609f5f45456db2ee7b",
+  "reviewed": "2026-12-30",
+  "play": "https://andynu.com/bloodbrick/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated for art; OpenMono font under OFL",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse or arrow keys move the paddle; click or space launches; p pauses; touch drag supported per README.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

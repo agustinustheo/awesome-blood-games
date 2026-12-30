@@ -1,0 +1,25 @@
+{
+  "slug": "hemo",
+  "title": "Hemo",
+  "summary": "PSP shooter proof of concept: a white blood cell shoots viruses, spares red cells and collects oxygen for points.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "kubukoz",
+  "repo": "kubukoz/blood-psp",
+  "commit": "9803a67bfd975903fdd1528684762e85401641fe",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "handheld"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "Apache-2.0",
+  "assets": "No separate art or audio files; sound is synthesized by the game code.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "D-pad or analog stick to move, X to shoot, START to begin or pause.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

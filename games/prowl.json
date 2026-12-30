@@ -1,0 +1,27 @@
+{
+  "slug": "prowl",
+  "title": "Prowl",
+  "summary": "A cat steals the jewels of a museum at night while guards with lamps hunt it. Lives run out when it is caught.",
+  "kind": "blood",
+  "genre": "action",
+  "author": "bjarneo",
+  "repo": "bjarneo/b2d",
+  "commit": "c4772f3dee1db2dfdf4aa21d332fc64280fed481",
+  "reviewed": "2026-12-30",
+  "play": "https://bjarneo.github.io/b2d/play/prowl/",
+  "platforms": [
+    "browser",
+    "linux",
+    "android"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD, Shift, or your own keys",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

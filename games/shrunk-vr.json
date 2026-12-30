@@ -1,0 +1,25 @@
+{
+  "slug": "shrunk-vr",
+  "title": "Shrunk VR",
+  "summary": "A six-millimetre adventure through one house: solve a puzzle in each chapter, with a two-player mode linked by a copied code.",
+  "kind": "blood",
+  "genre": "adventure",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/shrunk-vr",
+  "commit": "714351183fd626cc38922042eb1e898a3efeed51",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/shrunk-vr/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

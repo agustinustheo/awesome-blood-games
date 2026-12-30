@@ -1,0 +1,25 @@
+{
+  "slug": "blood-terramaze",
+  "title": "blood-terramaze",
+  "summary": "An astronaut digs through a maze of dirt, clay, stone and gold to reach the hatch before the air runs out.",
+  "kind": "blood",
+  "genre": "adventure",
+  "author": "andynu",
+  "repo": "andynu/blood-terramaze",
+  "commit": "bd89ff8f40a8506e60239e422624978faa5a7bba",
+  "reviewed": "2026-12-30",
+  "play": "https://andynu.com/bloodterramaze/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated for art; OpenMono font under OFL",
+  "fanMade": false,
+  "ai": false,
+  "controls": "a d or arrows walk; w, up or space jump and fly; mouse aims, hold left to dig, right or e to place; b and t buy upgrades.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

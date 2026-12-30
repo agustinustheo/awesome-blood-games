@@ -1,0 +1,25 @@
+{
+  "slug": "millionfold",
+  "title": "Millionfold",
+  "summary": "Original city-builder: draw roads, run an economy and follow residents through a city of a million people.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "maxnoller",
+  "repo": "maxnoller/millionfold",
+  "commit": "23d42651157a91d01440fe8992723d220d768712",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "linux"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "Procedurally generated buildings and land; DejaVu-derived font per README; no license chosen for the code.",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Mouse and keyboard, gamepad via Linux evdev. Keys are listed in docs/playing.md.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

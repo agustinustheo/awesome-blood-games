@@ -1,0 +1,26 @@
+{
+  "slug": "cubedrop",
+  "title": "Cubedrop",
+  "summary": "Falling-block roguelike in a pixel-art western town: drop crates, chain explosions, and build the town back up.",
+  "kind": "blood",
+  "genre": "roguelike",
+  "author": "mspellecacy",
+  "repo": "mspellecacy/cubedrop",
+  "commit": "4a7b400d4f6f348a644bdcef1399e83bb2b31522",
+  "reviewed": "2026-12-30",
+  "play": "https://mspellecacy.github.io/cubedrop/",
+  "platforms": [
+    "browser",
+    "linux"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "No asset files; all art and audio generated at startup (README).",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrows or WASD move, up turns, Down or Space drop, gamepad supported (README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

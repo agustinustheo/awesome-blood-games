@@ -1,0 +1,25 @@
+{
+  "slug": "vital-error",
+  "title": "Vital Error",
+  "summary": "Darkly comic VR surgery game: pass tools to a scrub nurse and treat 40 fictional patients across six operating rooms.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/surgeon-vr",
+  "commit": "aba8452b80e158751258caea7ed043e8c4cdc1f5",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/surgeon-vr/play.html",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "VR controllers or bare hands. Desktop mouse, and touch on phones.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

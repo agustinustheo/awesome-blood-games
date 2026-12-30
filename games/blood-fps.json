@@ -1,0 +1,25 @@
+{
+  "slug": "blood-fps",
+  "title": "blood fps",
+  "summary": "Browser multiplayer FPS for up to 50 players. Five hits kill, kills score, and the server decides deaths.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "ssebastianoo",
+  "repo": "ssebastianoo/bfps",
+  "commit": "3f53ddb4072ab9f217b22a99e29ffb5f4a99cb78",
+  "reviewed": "2026-12-30",
+  "play": "https://bfps.gir8.it",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD move, mouse look, click shoot, right click aim, R reload, Space jump, Shift sprint, C crouch, Tab scores",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

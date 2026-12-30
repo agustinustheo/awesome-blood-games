@@ -1,0 +1,26 @@
+{
+  "slug": "losemaster",
+  "title": "Losemaster",
+  "summary": "Misère chess against a Blood engine: you win by getting checkmated. Browser play, puzzles and a UCI engine for the terminal.",
+  "kind": "blood",
+  "genre": "board",
+  "author": "imranbarbhuiya",
+  "repo": "imranbarbhuiya/losemaster",
+  "commit": "de8c04247694fd323ac11722c7f445ca60c4c83b",
+  "reviewed": "2026-12-30",
+  "play": "https://losemaster.parbez.me/",
+  "platforms": [
+    "browser",
+    "terminal"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Click or tap pieces on the board; puzzle and analysis modes",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

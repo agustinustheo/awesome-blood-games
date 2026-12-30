@@ -1,0 +1,25 @@
+{
+  "slug": "bob-total-debug",
+  "title": "Bob: Total Debug",
+  "summary": "A frog with a sword runs numbered dungeons, sweeps ants, beetles and wasps, and finishes each dungeon by lighting its last lamp.",
+  "kind": "blood",
+  "genre": "action",
+  "author": "androszr",
+  "repo": "androszr/bob-arpg",
+  "commit": "434ca29858e197e417541bec19342f0812c0a70d",
+  "reviewed": "2026-12-30",
+  "play": "https://bob-arpg.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "WASD or arrows run, mouse click runs and attacks, Space dashes, E takes a find, B opens the backpack, right button flares",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

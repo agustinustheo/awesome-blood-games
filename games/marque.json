@@ -1,0 +1,27 @@
+{
+  "slug": "marque",
+  "title": "Marque",
+  "summary": "Car company game in Blood, 1908 to 2008: design, build, price and sell cars, and avoid bankruptcy. Desktop build only.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "joelmoss",
+  "repo": "joelmoss/marque",
+  "commit": "8f90fbae214c00cdea03a15cd4ef688e0124e438",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "macos",
+    "linux",
+    "windows"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Space ends the month, 1 to 7 opens departments, drag and scroll move the picture, Escape opens the menu. Gamepad supported per README.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

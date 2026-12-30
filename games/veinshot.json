@@ -1,0 +1,25 @@
+{
+  "slug": "veinshot",
+  "title": "Veinshot",
+  "summary": "Gothic puzzle shooter: bend shots with mirrors and shutters to hit targets across 36 rooms, with campaign and arcade modes.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/veinshot",
+  "commit": "cdae8a809c8f5e056daf388b5cbdd146df6ddf22",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/veinshot/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse or touch to aim and fire. Q/E or number keys change gun, R reloads, Space focuses. Quest controllers or hands in WebXR.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

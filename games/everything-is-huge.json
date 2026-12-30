@@ -1,0 +1,25 @@
+{
+  "slug": "everything-is-huge",
+  "title": "Everything Is Huge",
+  "summary": "Survive as a two-inch-tall house-sitter in an overgrown lawn: tame creatures, build, farm, and reach one of two endings.",
+  "kind": "blood",
+  "genre": "survival",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/everything-is-huge",
+  "commit": "871713a654edba98b99d227f6702cb93a55514b9",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/everything-is-huge/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Browser keyboard and mouse, gamepad via navigator.getGamepads, and an on-screen touch layer (#touch in web/index.html).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

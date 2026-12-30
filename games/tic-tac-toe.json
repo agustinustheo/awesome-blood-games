@@ -1,0 +1,25 @@
+{
+  "slug": "tic-tac-toe",
+  "title": "Tic Tac Toe",
+  "summary": "Tic-tac-toe in the browser: two players or a CPU at three levels, first to two round wins takes the match, with undo.",
+  "kind": "blood",
+  "genre": "board",
+  "author": "blood-lang-code",
+  "repo": "blood-lang-code/tic-tac-toe",
+  "commit": "2ab14449138a6513a42230c98a87a029657492cb",
+  "reviewed": "2026-12-30",
+  "play": "https://blood-lang-code.github.io/tic-tac-toe/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Tap squares, Tab and Enter, or keys 1-9; U to undo",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

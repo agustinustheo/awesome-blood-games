@@ -1,0 +1,25 @@
+{
+  "slug": "dawn-dash",
+  "title": "Dawn Dash",
+  "summary": "Endless 3D runner: a vampire runs home before sunrise, dodging trams and hunters.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "DhanushNehru",
+  "repo": "DhanushNehru/dawn-dash",
+  "commit": "ca8775b9e31515866ad8f705fe464594893f59f5",
+  "reviewed": "2026-12-30",
+  "play": "https://dhanushnehru.github.io/dawn-dash/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrows or WASD change lane, jump and slide; P pauses; swipe on a phone",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

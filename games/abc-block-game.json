@@ -1,0 +1,25 @@
+{
+  "slug": "abc-block-game",
+  "title": "ABC Block Game",
+  "summary": "Touch-friendly wooden letter-block game: stack and toss blocks, find letters, and spell twelve words, all in one offline HTML page.",
+  "kind": "blood",
+  "genre": "educational",
+  "author": "BuiltByGoat",
+  "repo": "BuiltByGoat/abc-blocks",
+  "commit": "cbc1623e4102e24890f95020a0f3f96de6ae890a",
+  "reviewed": "2026-12-30",
+  "play": "https://builtbygoat.dev/play/abc-blocks/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "Synthesized audio; voice clips from Piper en_US-amy-medium (license not checked)",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Tap letters in the tray to drop blocks, drag to stack or toss, tap or drag letters to spell words",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

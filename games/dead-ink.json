@@ -1,0 +1,25 @@
+{
+  "slug": "dead-ink",
+  "title": "Dead Ink",
+  "summary": "Top-down zombie arcade: hold the plaza, buy perks and guns, power machines, open zones and survive the waves and bosses.",
+  "kind": "blood",
+  "genre": "survival",
+  "author": "Coolide",
+  "repo": "Coolide/DeadInk",
+  "commit": "d7c746725eb3ad2d87309b9d0eae3e26dd399a1b",
+  "reviewed": "2026-12-30",
+  "play": "https://coolide.github.io/DeadInk/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "Code MIT. Voice lines from a text-to-speech model, per README. Fonts under OFL.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD to move, mouse to aim, click or Space to fire, E to buy and power machines, R reload, 1-3 or Q switch guns, Tab for the scoreboard, Esc or P pause.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

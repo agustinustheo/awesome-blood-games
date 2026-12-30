@@ -1,0 +1,25 @@
+{
+  "slug": "meatgrinder-night-shift-at-slaughterhouse-13",
+  "title": "MEATGRINDER: Night Shift at Slaughterhouse 13",
+  "summary": "Side-scrolling shooter across five levels of a rogue slaughterhouse: run, dash, switch between four weapons, clear levels, and win or die.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "BAGR",
+  "repo": "BAGR/meatgrinder",
+  "commit": "b481101ca583613a0db5ff95318353b875e12f05",
+  "reviewed": "2026-12-30",
+  "play": "https://bagr.github.io/meatgrinder/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated (README says art and sound are generated in-repo)",
+  "fanMade": false,
+  "ai": false,
+  "controls": "A/D or arrows run, Space or W jump, Shift dash, mouse aim, click or J fire, 1-4 pick weapons, Esc pause",
+  "notice": "The ready-made .exe in the repository is not checked",
+  "ours": false,
+  "image": null
+}

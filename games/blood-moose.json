@@ -1,0 +1,25 @@
+{
+  "slug": "blood-moose",
+  "title": "Blood Moose",
+  "summary": "Linux game: each subfolder is a cave and each file a monster. Beat the biggest file to win. Reads only file names and sizes.",
+  "kind": "blood",
+  "genre": "action",
+  "author": "vamsikalagaturu",
+  "repo": "vamsikalagaturu/blood-moose",
+  "commit": "4d20d9004a72d26196d4ddb795ee0d3a15ee8b91",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "linux"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse, or arrow keys, WASD or HJKL to run; click or Space to charge; Enter to start; Q or Esc to quit.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

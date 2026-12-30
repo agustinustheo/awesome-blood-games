@@ -1,0 +1,25 @@
+{
+  "slug": "pong",
+  "title": "Pong",
+  "summary": "Pong against a machine modeled on the 1972 cabinet, for one or two players on keyboard or mouse; first to 11 wins.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "chhoumann",
+  "repo": "chhoumann/blood-pong",
+  "commit": "8433319d8bed54a3cb3d77373d9a430117bcbc5f",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "macos"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": false,
+  "controls": "W and S or mouse for player 1, arrow keys for player 2, Space or click serves, pauses and resumes",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

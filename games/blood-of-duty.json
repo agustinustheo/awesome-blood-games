@@ -1,0 +1,25 @@
+{
+  "slug": "blood-of-duty",
+  "title": "Blood of Duty",
+  "summary": "Five-a-side FPS with bots. The first squad to 60 points, or the higher score after eight minutes, wins.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/blood-of-duty",
+  "commit": "128cc7e5351a247e3aa2ddd6e8094e6b9df91f03",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/blood-of-duty/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD move, mouse fire and aim, Space jump, R reload, 1 2 3 choose gun; gamepad supported",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

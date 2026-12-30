@@ -1,0 +1,25 @@
+{
+  "slug": "sunwake",
+  "title": "Sunwake",
+  "summary": "Hydrofoil racer over three island courses: steer, boost over blue ramps, collect rings and race your saved ghost run.",
+  "kind": "blood",
+  "genre": "racing",
+  "author": "DECRUX9812",
+  "repo": "DECRUX9812/sunwake",
+  "commit": "91ff67e854fe707ad5ddefa2e22df75f15327eb5",
+  "reviewed": "2026-12-30",
+  "play": "https://decrux9812.github.io/sunwake/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": null,
+  "assets": "Three.js under MIT (vendored). No image or sound files, per README. Project license not stated (no LICENSE file).",
+  "fanMade": false,
+  "ai": false,
+  "controls": "A/D, arrow keys or horizontal drag to steer; hold Space or the Boost button to boost; Esc or P pauses; R restarts.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "apogee",
+  "title": "Apogee",
+  "summary": "Fly a twin-fan aircraft through generated mountains to deliver mail in wind and squalls.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "OneNoted",
+  "repo": "OneNoted/blood-apogee",
+  "commit": "e3a6375538aaa8687128504760788d64f572e14b",
+  "reviewed": "2026-12-30",
+  "play": "https://onenoted.github.io/blood-apogee/",
+  "platforms": [
+    "browser",
+    "macos",
+    "linux",
+    "terminal"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Hold R to rise, W to fly, S to brake, F to land; E hands the controls to the autopilot; mouse and touch work",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "chimebound",
+  "title": "Chimebound",
+  "summary": "Offline logic puzzle with generated boards, undo, hints, a daily board, and a celebration scene when you finish.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "jan-bures",
+  "repo": "jan-bures/chimebound-blood",
+  "commit": "bae777b5a8faf1644730b8e6e98acdca0ec5a756",
+  "reviewed": "2026-12-30",
+  "play": "https://janbures.dev/chimebound",
+  "platforms": [
+    "browser",
+    "android",
+    "windows"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Pointer or touch on the board; keyboard shortcuts on desktop.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "blackout-archive",
+  "title": "Blackout Archive",
+  "summary": "First-person 3D horror: collect five files in a dark archive while something hunts you by light and sound.",
+  "kind": "blood",
+  "genre": "horror",
+  "author": "monikalnbo",
+  "repo": "monikalnbo/blackout-archive",
+  "commit": "4de25a840c9293d78ec9e85f61d24937d7bb019b",
+  "reviewed": "2026-12-30",
+  "play": "https://monikalnbo.github.io/blackout-archive/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "APACHENC-1.0",
+  "assets": "Original; materials are procedural in the shader, no textures (README).",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrows move, mouse look, Shift run, F flashlight, R restart (README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

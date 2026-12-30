@@ -1,0 +1,25 @@
+{
+  "slug": "tiles",
+  "title": "Tiles",
+  "summary": "Native Linux GTK4 version of the 2048 puzzle with score, saved best score, and win and game-over overlays.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "hakergeniusz",
+  "repo": "hakergeniusz/tiles",
+  "commit": "2fa922e43adc59d8721d300b9c0f98b54801d20d",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "linux"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "LicenseRef-MITNC-1.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrow keys, WASD or HJKL slide tiles; New Game button; hamburger menu for color mode",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

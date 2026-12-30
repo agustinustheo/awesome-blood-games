@@ -1,0 +1,25 @@
+{
+  "slug": "ring-in-blood",
+  "title": "Ring (in Blood)",
+  "summary": "Early WIP rhythm game: tap ring patterns to songs and get scored and rated on phone or computer.",
+  "kind": "blood",
+  "genre": "rhythm",
+  "author": "nullinstinct",
+  "repo": "nullinstinct/ring-blood",
+  "commit": "61f00df2cf6749da233702d8e1a872b02fa94011",
+  "reviewed": "2026-12-30",
+  "play": "https://nullinstinct.github.io/ring-blood/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Tap or click the rings. Song and menu navigation by pointer.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

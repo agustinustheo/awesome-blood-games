@@ -1,0 +1,25 @@
+{
+  "slug": "hemogoblin",
+  "title": "Hemogoblin",
+  "summary": "Poke Gary the heart in a cartoon clicker with 20 businesses, 222 upgrades and an ending at Maximum Blood.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/hemogoblin",
+  "commit": "e319d00f722982515007a32a2d6a9ba769bd0b1f",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/hemogoblin/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Tap or click Gary, hold a finger to poke slowly. Menus and settings are on screen.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

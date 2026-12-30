@@ -1,0 +1,25 @@
+{
+  "slug": "last-warning",
+  "title": "Last Warning",
+  "summary": "Top-down neo-noir action vertical slice: shoot, strike and dodge through a nightclub encounter and a three-phase boss, graded for score.",
+  "kind": "blood",
+  "genre": "action",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/last-warning",
+  "commit": "e250b00d6cdfda66e439ea117c47d3c658a28d2f",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/last-warning/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "Models, music, sound, images, video, story and characters are CC BY 4.0 (LICENSE-ASSETS.md), per README",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD and mouse to move and aim; left mouse fires, right mouse strikes, Space dodges; controller supported",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "museum-of-small-apocalypses",
+  "title": "Museum of Small Apocalypses",
+  "summary": "Incremental game in a night-shift museum of small apocalypses: buy studies, route globes and work toward an ending and collections.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/museum-of-small-apocalypses",
+  "commit": "bb3d028bee957621f4d604f473839e609fef7ee9",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/museum-of-small-apocalypses/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse or touch to choose and turn globes; keyboard keys such as T, F, G and P; gamepad supported",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

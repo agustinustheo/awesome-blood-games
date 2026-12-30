@@ -1,0 +1,27 @@
+{
+  "slug": "water-sort",
+  "title": "Water Sort",
+  "summary": "Water sort puzzle with 300 levels: pour liquid between tubes until each holds one colour, with stars for short solves.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "arafatamim",
+  "repo": "arafatamim/watersort",
+  "commit": "75894b54978f9027b747d1fa53402f77b4124b29",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "linux",
+    "android",
+    "handheld"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse click to pick and pour, arrows or WASD to move, Space or Enter to pour, Z or U to undo, P to pause, gamepad supported.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

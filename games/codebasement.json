@@ -1,0 +1,25 @@
+{
+  "slug": "codebasement",
+  "title": "Codebasement",
+  "summary": "Roguelike where folders become floors, files become rooms and functions become monsters. Paste a public GitHub repo link to play it.",
+  "kind": "blood",
+  "genre": "roguelike",
+  "author": "benjam11n",
+  "repo": "benjam11n/codebasement",
+  "commit": "93c617a719afb3dd9a0eab977587a8e224afdb20",
+  "reviewed": "2026-12-30",
+  "play": "https://codebasement.pages.dev",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated; bundled samples carry their own licenses",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD move, mouse or arrow keys shoot, Space dash, E use command, Tab map, Esc pause",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

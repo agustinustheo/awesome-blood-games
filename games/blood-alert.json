@@ -1,0 +1,26 @@
+{
+  "slug": "blood-alert",
+  "title": "Blood Alert",
+  "summary": "Base-building and tank war game re: skirmish and campaign missions, a map editor and matches between machines.",
+  "kind": "blood",
+  "genre": "strategy",
+  "author": "johnafarmer",
+  "repo": "johnafarmer/blood-alert",
+  "commit": "96da7dbf3ebded44680bffdf0fc31942cd222048",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "macos",
+    "linux"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "GPL-3.0-or-later",
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": true,
+  "controls": "Mouse to select and order units, per README. Full key list is in docs/manual.md, which was not read.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

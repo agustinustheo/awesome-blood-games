@@ -1,0 +1,25 @@
+{
+  "slug": "only-blood",
+  "title": "Only Blood",
+  "summary": "Climb a generated body from heel to skull with heartbeat-timed jumps; falling back down and reaching the top are the run's outcomes.",
+  "kind": "blood",
+  "genre": "platformer",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/only-blood",
+  "commit": "c90e7dc2ab1d43c654fdaf04dcd9c665db005541",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/only-blood/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "MIT for code; fonts under SIL OFL; no recorded sounds, models or textures per README",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrows to move, mouse to look, Space to jump, Shift to sprint; gamepad and touch supported",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

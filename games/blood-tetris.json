@@ -1,0 +1,25 @@
+{
+  "slug": "blood-tetris",
+  "title": "BLOOD TETRIS",
+  "summary": "Tetris in the Blood language, with a native Windows GUI and a terminal version. Saves the best score to a local file.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "heiziwangAA",
+  "repo": "heiziwangAA/blood-tetris-elosifangkuai",
+  "commit": "f1a6cbdcaddfc931966a7381d8b5f3b6928efda3",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "windows"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Arrows or A/D move, Up or X rotate, Z counter-rotate, Down soft drop, Space hard drop, C hold, P or Esc pause, Enter start, Q quit",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

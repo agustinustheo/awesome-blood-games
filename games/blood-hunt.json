@@ -1,0 +1,25 @@
+{
+  "slug": "blood-hunt",
+  "title": "Blood Hunt",
+  "summary": "Arcade duck shooter with 108 hunts across 18 locations, weapons and upgrades. Browser and Quest 3 via WebXR.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/blood-hunt",
+  "commit": "35bf3f7210517b09390026d5289733df2f606081",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/blood-hunt/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Point and click or arrow keys and Space to shoot, A and D to move on the dock, R to reload; Quest controllers and hands in VR",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "blood-tetris-varyform",
+  "title": "Blood Tetris",
+  "summary": "Tetris for macOS with SRS rotation, hold, T-spins and a saved best score.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "varyform",
+  "repo": "varyform/blood-tetris",
+  "commit": "ef8c3d94483f086eac356c8b4c2155d1df8db7e1",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "macos"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": false,
+  "controls": "Left and right arrows move; down falls faster; Space drops; Up or X turns right; Z turns left; A turns around; C or Shift hold; Esc or P pause.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

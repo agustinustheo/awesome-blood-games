@@ -1,0 +1,25 @@
+{
+  "slug": "one-last-scuff",
+  "title": "One Last Scuff",
+  "summary": "Steer a floor buffer across a prom dance floor, polishing panels without leaving heel marks; each court ends when the floor is clean.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/one-last-scuff",
+  "commit": "d373cd02281f113752902fab70e56080ad0697b1",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/one-last-scuff/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "Original assets CC BY 4.0 to the extent the publisher holds rights; ImageGen illustrations listed in ASSETS.md",
+  "fanMade": false,
+  "ai": false,
+  "controls": "A and D pivot, Space or down brakes and scuffs, Esc pauses; mouse, touch and controller supported",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

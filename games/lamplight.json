@@ -1,0 +1,25 @@
+{
+  "slug": "lamplight",
+  "title": "Lamplight",
+  "summary": "Turn a lighthouse lamp to guide boats through fog past rocks into a harbour. Win at eight home, lose at two wrecks.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "TheOrcDev",
+  "repo": "TheOrcDev/lamplight",
+  "commit": "15863b5de4376c82583c8963e15e5e0ab8c72f9c",
+  "reviewed": "2026-12-30",
+  "play": "https://lamplight-3f73bcce09.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT OR Apache-2.0",
+  "assets": "No model, picture or sound files; shapes and sounds are generated in code.",
+  "fanMade": false,
+  "ai": true,
+  "controls": "A/D or arrows turn the lamp; hold Space for a wider beam; R new night",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

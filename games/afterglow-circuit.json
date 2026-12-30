@@ -1,0 +1,25 @@
+{
+  "slug": "afterglow-circuit",
+  "title": "Afterglow Circuit",
+  "summary": "Single-player 3D inline skating game in Prism Bay. Story calls, contracts with scoring, races and tricks. Engine in Blood.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/afterglow-circuit",
+  "commit": "a7013279d94a32e8a1ef6d1a5f47c7be61150825",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/afterglow-circuit/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrows push and steer, Space jumps, J/K/L/I trick keys, gamepad and touch supported",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

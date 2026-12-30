@@ -1,0 +1,26 @@
+{
+  "slug": "bloom-high-water",
+  "title": "Bloom: High Water",
+  "summary": "A short first-person shooter in Blood: one shotgun, one level, and a flood to walk upstream against.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "apage43",
+  "repo": "apage43/bloom",
+  "commit": "bd6e6e40ac495e8ae23eae25e0040b13340ca34d",
+  "reviewed": "2026-12-30",
+  "play": "https://bloom.plausiblyreliable.com",
+  "platforms": [
+    "browser",
+    "linux"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD and mouse; left click fires, R reloads, Space jumps, Shift dashes, Tab shows the way",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

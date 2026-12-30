@@ -1,0 +1,26 @@
+{
+  "slug": "blood-snake",
+  "title": "Blood Snake",
+  "summary": "Terminal Snake with a computer rival, two-player mode, power-ups and replays. Scores are saved in your home folder.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "cybort360",
+  "repo": "cybort360/blood-snake",
+  "commit": "435c422bde7e080c11177c42b31d3b0029ae39d9",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "terminal",
+    "macos"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrows or WASD steer. P pauses, R restarts, M opens the menu, Q quits.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "escapement",
+  "title": "Escapement",
+  "summary": "Clockwork factory builder on a drained seabed. Build belts and machines toward the Ark launch.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/escapement",
+  "commit": "6938158c182867d1d6ed0b06f6e1223b209dcb06",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/escapement/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse and keyboard to build and mine; touch input also handled in js/touch.js",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

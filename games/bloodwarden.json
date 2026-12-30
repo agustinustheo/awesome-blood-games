@@ -1,0 +1,26 @@
+{
+  "slug": "bloodwarden",
+  "title": "Bloodwarden",
+  "summary": "Side-scrolling planet-defence shooter: shoot Harvesters, catch falling colonists and set them down at domes.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "fancellu",
+  "repo": "fancellu/bloodwarden",
+  "commit": "4c7482bc6b8ca61d28d7d0602c9f746be1f1af80",
+  "reviewed": "2026-12-30",
+  "play": "https://bloodwarden.vercel.app",
+  "platforms": [
+    "browser",
+    "windows"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrows or WASD move; Space laser, X missile, B bomb, Shift sprint, P pause; touch buttons and gamepad",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

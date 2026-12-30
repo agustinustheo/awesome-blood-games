@@ -1,0 +1,26 @@
+{
+  "slug": "strata",
+  "title": "Strata",
+  "summary": "A 1-bit RPG: cross a low shore, talk with its inhabitants and carry your choices across twelve maps to one of several endings.",
+  "kind": "blood",
+  "genre": "rpg",
+  "author": "rastreus",
+  "repo": "rastreus/strata",
+  "commit": "577127b6341206fd2c90b7b3e4da2c5574cd5f29",
+  "reviewed": "2026-12-30",
+  "play": "https://rastreus.com/strata/",
+  "platforms": [
+    "browser",
+    "handheld"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrow keys or WASD to move and choose, Enter confirms, Esc goes back, M opens the menu, B the bestiary; gamepads and on-screen buttons are also supported.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

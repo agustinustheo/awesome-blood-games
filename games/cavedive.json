@@ -1,0 +1,25 @@
+{
+  "slug": "cavedive",
+  "title": "cavedive",
+  "summary": "First-person Blood mining game in a dark voxel cave: dig ore, sell it, and buy a stake in the machine until you own it.",
+  "kind": "blood",
+  "genre": "survival",
+  "author": "an1pse",
+  "repo": "an1pse/cavedive",
+  "commit": "60871b69c1af801fc632b51aa73451d32f2bbf7e",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "macos"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "BSD-2-Clause",
+  "assets": "CC BY 4.0 for the sword art (credited); other sound, model and atlas files are generated in-repo",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD move, mouse look, Space jump, hold left click to dig, right click to place or swing, E use machine, Esc pause",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

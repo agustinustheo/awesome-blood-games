@@ -1,0 +1,25 @@
+{
+  "slug": "sky-relay",
+  "title": "Sky Relay",
+  "summary": "Third-person 3D platformer with automation: jump routes, record couriers, unlock upgrades and chase par times on challenge modes.",
+  "kind": "blood",
+  "genre": "platformer",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/sky-relay",
+  "commit": "c8c3d38fbfc33afd0c011e0bc75b3e3b599566b1",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/sky-relay/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "CC BY 4.0 for original media (ASSETS.md), per README",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Hold W to move forward, Space to jump, drag to look; gamepad and touch supported",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

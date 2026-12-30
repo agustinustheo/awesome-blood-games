@@ -1,0 +1,26 @@
+{
+  "slug": "blood-space-station",
+  "title": "Blood Space Station",
+  "summary": "Turn-based puzzle: route one spare oxygen tank to keep a space station's rooms alive.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "k98a73",
+  "repo": "k98a73/blood-space-station",
+  "commit": "f3c358ead578ba1dbd565a88640eb86f8fb1bd50",
+  "reviewed": "2026-12-30",
+  "play": "https://k98a73.github.io/blood-space-station/",
+  "platforms": [
+    "browser",
+    "terminal"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "MIT for project files; README says no third-party images or models are included.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse and keyboard in the browser (keydown handler in web/app.mjs); terminal mode via src/play.blood.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

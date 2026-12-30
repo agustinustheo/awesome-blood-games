@@ -1,0 +1,25 @@
+{
+  "slug": "blood-games",
+  "title": "Blood Games",
+  "summary": "Twenty small arcade games in one browser hall, each with 100 levels and high scores.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "dpraanav558-glitch",
+  "repo": "dpraanav558-glitch/blood-games",
+  "commit": "1f18fa02c41d8af481c8643913855a6c0d1763bc",
+  "reviewed": "2026-12-30",
+  "play": "https://blood-games.pranavdhabale.workers.dev/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "MIT. No image or sound files; pictures and music are generated in code, per README.",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Keyboard, mouse or finger, depending on the game; M toggles music; the hall lists the games.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

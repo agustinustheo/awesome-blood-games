@@ -1,0 +1,26 @@
+{
+  "slug": "mini-games-slipstream-hippo-s-picnic-turtle-s-way-home-beaver-s-da",
+  "title": "Mini Games (Slipstream, Hippo's Picnic, Turtle's Way Home, Beaver's Da",
+  "summary": "Four small Blood games: Grand Prix racing, puzzle feeding, a hexagon board to get a turtle home, and building a dam that must hold.",
+  "kind": "blood",
+  "genre": "other",
+  "author": "gothammm",
+  "repo": "gothammm/mini-games",
+  "commit": "7154be9c753c744d9b6d8b897e55468e9513c415",
+  "reviewed": "2026-12-30",
+  "play": "https://gothammm.github.io/mini-games/",
+  "platforms": [
+    "browser",
+    "macos"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse or one finger in the puzzle games; Slipstream also takes keys, a gamepad and on-screen buttons.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

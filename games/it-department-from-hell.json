@@ -1,0 +1,25 @@
+{
+  "slug": "it-department-from-hell",
+  "title": "IT Department From Hell",
+  "summary": "Fix office computers and printers as the only IT staff. Keep uptime and patience up and clock out before the shift ends.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/it-department-from-hell",
+  "commit": "f40ec2f002f6e581c1c1065b4f11e24f3d89b948",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/it-department-from-hell/play.html",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Headset: pinch, grip or poke with hands or controllers, stick to walk. Flat screen: mouse, keyboard or touch.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

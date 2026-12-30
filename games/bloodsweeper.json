@@ -1,0 +1,25 @@
+{
+  "slug": "bloodsweeper",
+  "title": "bloodsweeper",
+  "summary": "Minesweeper where the mines are drops of blood, with a no-guess assist.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "luiscleto",
+  "repo": "luiscleto/bloodsweeper",
+  "commit": "a8e56dd81198a407615b04ea3dab40bf26eaa511",
+  "reviewed": "2026-12-30",
+  "play": "https://cleto.dev/bloodsweeper/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse or touch: reveal, flag, chord; Assist button when stuck",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

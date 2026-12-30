@@ -1,0 +1,26 @@
+{
+  "slug": "arcana",
+  "title": "Arcana",
+  "summary": "Tarot table in Blood that draws cards from entropy, with a Major Arcana journey you win or lose by health. Optional LLM narration.",
+  "kind": "blood",
+  "genre": "other",
+  "author": "jmfx1",
+  "repo": "jmfx1/arcana",
+  "commit": "13aa9bb557d3f6706d4c655bba87e2a6be4228f1",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "macos",
+    "terminal"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "Apache-2.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse clicks: pick a spread, press Deal, click cards to turn them; Journey plays one card per station.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

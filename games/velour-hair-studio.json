@@ -1,0 +1,25 @@
+{
+  "slug": "velour-hair-studio",
+  "title": "Velour Hair Studio",
+  "summary": "Hair salon sim: match client briefs with cutting, styling and coloring tools, get graded per appointment, and grow a business.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/stylist-vr",
+  "commit": "e744293536426b0090e1319dfd0fd4468455dcec",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/stylist-vr/play.html",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse or touch to brush hair and drag the camera. Keyboard I for missed locks. WebXR controllers or hands in VR.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

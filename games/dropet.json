@@ -1,0 +1,27 @@
+{
+  "slug": "dropet",
+  "title": "dropet",
+  "summary": "Tamagotchi-style blood-drop pet in pure Blood: feed, poke, play an orb game and wash, then watch it grow.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "raythurman2386",
+  "repo": "raythurman2386/dropet",
+  "commit": "2b7a7f5301b9663a2de76fcf7551f533c9026ad1",
+  "reviewed": "2026-12-30",
+  "play": "https://raythurman2386.github.io/dropet/",
+  "platforms": [
+    "browser",
+    "linux",
+    "terminal"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Click or tap the canvas buttons, or keys F feed, P play, Space poke, C wash, M sound.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

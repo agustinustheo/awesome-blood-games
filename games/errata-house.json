@@ -1,0 +1,25 @@
+{
+  "slug": "errata-house",
+  "title": "Errata House",
+  "summary": "Folding-paper puzzle adventure: fold pages to route a footnote through rooms to the door.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/errata-house",
+  "commit": "9dc06202478e14a2c581b3df12dbfd4751ba2b06",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/errata-house/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Arrows or WASD walk, 1/2/3 or Q then Space to fold, Z undo, V preview; mouse, touch and gamepad",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

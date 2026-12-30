@@ -1,0 +1,25 @@
+{
+  "slug": "paw-bone",
+  "title": "Paw & Bone",
+  "summary": "Local co-op top-down pixel roguelike for 1-4 players: cats and dogs clear rooms and bosses, ending in a win or a wipe report.",
+  "kind": "blood",
+  "genre": "roguelike",
+  "author": "zarnivoop",
+  "repo": "zarnivoop/paw-and-bone",
+  "commit": "333cbd2aca0ea0c4d1dab926a0922ac4b733320e",
+  "reviewed": "2026-12-30",
+  "play": "https://zarnivoop.github.io/paw-and-bone/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD move, mouse aim, LMB fire, Q or RMB ability, Space or Y action, Esc pause; gamepad supported",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

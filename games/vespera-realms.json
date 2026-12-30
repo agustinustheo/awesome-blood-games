@@ -1,0 +1,25 @@
+{
+  "slug": "vespera-realms",
+  "title": "VESPERA Realms",
+  "summary": "Third-person village adventure: fight raider waves with a longsword in procedural worlds.",
+  "kind": "blood",
+  "genre": "adventure",
+  "author": "sijanstu",
+  "repo": "sijanstu/vespera-engine",
+  "commit": "654d27367adc05701a21fa6ac70f76dc686dec1a",
+  "reviewed": "2026-12-30",
+  "play": "https://vespera.sijanbhandari.com.np/play.html",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "README says textures and characters are CC0 (Poly Haven, Quaternius)",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Keyboard and pointer (keydown/pointerdown handlers in renderer.js); key map not read in full.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

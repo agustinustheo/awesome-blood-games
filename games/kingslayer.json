@@ -1,0 +1,26 @@
+{
+  "slug": "kingslayer",
+  "title": "KINGSLAYER",
+  "summary": "Real-time hex chess variant: both sides move at once and pieces spend power to move and collide; play offline or in online rooms.",
+  "kind": "blood",
+  "genre": "strategy",
+  "author": "crpier",
+  "repo": "crpier/kingslayer",
+  "commit": "2b3ed61bcf852a140c7b0fe65285cadc827f04b7",
+  "reviewed": "2026-12-30",
+  "play": "https://kingslayer.crispier.me",
+  "platforms": [
+    "browser",
+    "linux"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": null,
+  "assets": "Fonts under their own licences; art generated with ChatGPT Images, per README. No project LICENSE file.",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Tap or click your piece, then a marked hex to order a move; separate touch layout on phones; Q pauses; Escape or Back does not start a match.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

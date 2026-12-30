@@ -1,0 +1,25 @@
+{
+  "slug": "bloodline-bloody-poker",
+  "title": "Bloodline (Bloody Poker)",
+  "summary": "No-limit Texas Hold'em against AI opponents or in private rooms for 2-6 players, with chips that have no cash value.",
+  "kind": "blood",
+  "genre": "board",
+  "author": "raufimusaddiq",
+  "repo": "raufimusaddiq/bloodline",
+  "commit": "79ab50a43891c03220b835470bf7a0c0e22ae8d7",
+  "reviewed": "2026-12-30",
+  "play": "https://games.musaddiqr.com",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Poker table controls are in web/poker.js; emulators use arrows to move, Z/X/A/S for buttons, Enter for Start, and touch buttons on touch screens.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

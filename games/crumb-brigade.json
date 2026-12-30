@@ -1,0 +1,25 @@
+{
+  "slug": "crumb-brigade",
+  "title": "Crumb Brigade",
+  "summary": "Single-player RPG at a dinner table with parry-timed battles, recruits and 90 recipes.",
+  "kind": "blood",
+  "genre": "rpg",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/crumb-brigade",
+  "commit": "cf25b58ac71ea9abcd3225c28c5c792c90a40451",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/crumb-brigade/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Space to parry, W/S or arrows to move lanes, R rally, B recipes; mouse, touch and gamepad",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

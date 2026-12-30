@@ -1,0 +1,25 @@
+{
+  "slug": "backwall",
+  "title": "Backwall",
+  "summary": "Paddle arcade game: return the ball, swing to smash bricks, break the core on the back wall and drop through seeded floors.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "ddunkijaco",
+  "repo": "ddunkijaco/backwall",
+  "commit": "a3a954a8fe58b42c4e1c5925f27430dbd0a595a7",
+  "reviewed": "2026-12-30",
+  "play": "https://ddunk.dev/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "Code MIT; no art or audio files, per README.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrows, WASD or mouse to move; space, Enter, Z, X or click to swing; P pauses; touch drag and a SWING button; gamepad supported.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "carapace-keep",
+  "title": "Carapace Keep",
+  "summary": "Tower defense on a beetle's back. A campaign of crossings with lose and retry, a Three.js renderer and a simulation in Blood.",
+  "kind": "blood",
+  "genre": "strategy",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/carapace-keep",
+  "commit": "9370064cc3494b8b11c98d0e70f5949b9d39f3f0",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/carapace-keep/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Click or tap to aim and spin, A/D or arrows turn, V vent, Space pulse, R rescue; keyboard, touch and gamepad",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

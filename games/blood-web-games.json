@@ -1,0 +1,25 @@
+{
+  "slug": "blood-web-games",
+  "title": "Blood Web Games",
+  "summary": "Forty small physics games with simulated liquid, each a short score-chasing round in the browser, written in Blood and drawn with WebGL2.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/blood-web-games",
+  "commit": "39008ce1ba565d7affa7a07a15cae936c5b73ca8",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/blood-web-games/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Tap, click or hold, depending on the game; each game shows its own controls",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

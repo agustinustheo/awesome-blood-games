@@ -1,0 +1,25 @@
+{
+  "slug": "brightwick",
+  "title": "Brightwick",
+  "summary": "A cozy 3D winter village game: help a family dance at a snowball, grow flowers, cook and collect stars.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "blood-stack",
+  "repo": "blood-stack/brightwick",
+  "commit": "ab17982ec6d700b1dbf2c2af46aef95b4d2848ad",
+  "reviewed": "2026-12-30",
+  "play": "https://bloodstack.dev/brightwick/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": false,
+  "controls": "WASD or stick to walk, tap glowing actions, C to switch family member",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "japow",
+  "title": "Japow",
+  "summary": "Snowboarding run down a Hokkaido powder mountain: lean to carve, jump and flip, flock birds for points; a fall ends the run.",
+  "kind": "blood",
+  "genre": "sports",
+  "author": "ciocan",
+  "repo": "ciocan/japow",
+  "commit": "6ca4f4537af0ce3e6760477441b493f76db6624b",
+  "reviewed": "2026-12-30",
+  "play": "https://japow.run",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": true,
+  "license": "AGPL-3.0",
+  "assets": "Code AGPL-3.0; resort map data from public sources; a web font of unchecked license.",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Left thumb or arrows/A/D to lean; right thumb or Up/W/space to jump; flick or arrows in the air to flip and spin; Shift to grab; Esc or P pauses.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

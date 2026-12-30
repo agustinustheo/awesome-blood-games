@@ -1,0 +1,25 @@
+{
+  "slug": "bloodstream",
+  "title": "BLOODSTREAM",
+  "summary": "Tower defense inside a human body: grow immune cells along the veins to stop invaders reaching the heart. Lose all lives and the run ends.",
+  "kind": "blood",
+  "genre": "strategy",
+  "author": "rickthegreatest",
+  "repo": "rickthegreatest/bloodstream",
+  "commit": "8ee3648b68925460e9874b2c82255acb4de9bc7c",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+    "macos"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse and keys: 1 to 8 picks a cell, click to place or open a panel, U I O for choices, Enter sends the next wave, Space freezes time",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

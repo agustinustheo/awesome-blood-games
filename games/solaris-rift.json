@@ -1,0 +1,25 @@
+{
+  "slug": "solaris-rift",
+  "title": "SOLARIS RIFT",
+  "summary": "Flight shooter over a raymarched canyon: fire at drones and the boss, ram for boost, hull and score, game over at zero hull.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "RickUsingGitHub",
+  "repo": "RickUsingGitHub/BloodGIG",
+  "commit": "02f5310a34f69f05cc7cdf973c67549fe0f0eabf",
+  "reviewed": "2026-12-30",
+  "play": "https://rickusinggithub.github.io/BloodGIG/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "WASD or arrows move, Space fire, Shift boost, Q quality, P pause, R restart; mouse drag and click also fire.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "blood-tris",
+  "title": "blood-tris",
+  "summary": "Falling-block puzzle with gelatin pieces: cleared rows drain, some pieces carry powers, and clearing rows quickly multiplies the score.",
+  "kind": "blood",
+  "genre": "puzzle",
+  "author": "andynu",
+  "repo": "andynu/blood-tris",
+  "commit": "56671a9f21906c41e2b7e5033e822f7fc0c1b6a8",
+  "reviewed": "2026-12-30",
+  "play": "https://andynu.com/bloodtris/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrow keys move, up or x turns, z turns back, down is soft drop, space hard drops, c holds, p pauses, r restarts",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

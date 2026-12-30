@@ -1,0 +1,25 @@
+{
+  "slug": "corpuscle-swarm-the-last-clot",
+  "title": "CORPUSCLE: SWARM - THE LAST CLOT",
+  "summary": "Story-driven 3D game: seal bleeding capillary breaches with a platelet swarm across five waves before the blood runs out.",
+  "kind": "blood",
+  "genre": "action",
+  "author": "DECRUX9812",
+  "repo": "DECRUX9812/corpuscle",
+  "commit": "b94837f69092449e7c717c05a58d4b11649d4736",
+  "reviewed": "2026-12-30",
+  "play": "https://decrux9812.github.io/corpuscle/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "MIT. No art or sound files for the swarm game, per README; synthesized audio and generated geometry.",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Mouse, touch or arrows/WASD move the reticle; hold click, touch or Space to stream the swarm and seal; P or Esc pause; M mute.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

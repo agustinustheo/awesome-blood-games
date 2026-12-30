@@ -1,0 +1,25 @@
+{
+  "slug": "iznanka",
+  "title": "Iznanka (ИЗНАНКА)",
+  "summary": "First-person liminal horror: find notes and open the exit each chapter while hunters chase you; the game ends with a chosen ending.",
+  "kind": "blood",
+  "genre": "horror",
+  "author": "RustamovAkrom",
+  "repo": "RustamovAkrom/iznanka",
+  "commit": "05d1f4d7653d2891ada29941676f1a433dfbeff1",
+  "reviewed": "2026-12-30",
+  "play": "https://rustamovakrom.github.io/iznanka/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD or arrows move, mouse look, Shift run, Space jump, F torch, Esc menu; on-screen stick on touch.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

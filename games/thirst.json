@@ -1,0 +1,26 @@
+{
+  "slug": "thirst",
+  "title": "Thirst",
+  "summary": "Pixel-art vampire RPG: wake in a grave, hunt rats and wolves, make choices across nights in a village, and reach an ending.",
+  "kind": "blood",
+  "genre": "rpg",
+  "author": "isaacadams",
+  "repo": "isaacadams/thirst",
+  "commit": "984ce7c365cd789cd63d926f3a44d192e6169fb0",
+  "reviewed": "2026-12-30",
+  "play": "https://isaacadams.github.io/thirst/",
+  "platforms": [
+    "browser",
+    "terminal"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": true,
+  "controls": "Arrow keys or WASD to move, Tab for the Night Guide, N for the checklist, C for your character.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

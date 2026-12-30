@@ -1,0 +1,25 @@
+{
+  "slug": "moths",
+  "title": "Moths",
+  "summary": "Stay still as a lantern and catch moths before morning; your count and best night are kept in the browser.",
+  "kind": "blood",
+  "genre": "arcade",
+  "author": "bbarker",
+  "repo": "bbarker/playlet",
+  "commit": "44476bf1c46caecb76f6f91c55b05b8927e06c3e",
+  "reviewed": "2026-12-30",
+  "play": "https://playlet.bloodpkgs.org/moths/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MPL-2.0",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Arrow keys or a stick move toward the moths; Enter, Space or a click begins; Escape quits; mouse or finger steers.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

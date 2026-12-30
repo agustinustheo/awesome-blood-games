@@ -1,0 +1,25 @@
+{
+  "slug": "be-kind-rewind",
+  "title": "Be Kind, Rewind",
+  "summary": "Run a 1998 video store in WebXR: check out rentals, handle returns and serve regulars through a shift, with campaigns and goals.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/rewind-vr",
+  "commit": "abf022c4ca353686af5cd66277e4630896aae567",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/rewind-vr/play.html",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

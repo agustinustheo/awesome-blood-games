@@ -1,0 +1,25 @@
+{
+  "slug": "bullet",
+  "title": "Bullet",
+  "summary": "Hold a rooftop against five infected with an unlimited rifle. Kill all five to win; every lethal shot replays in slow motion.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "blood-stack",
+  "repo": "blood-stack/bullet",
+  "commit": "17577772883bb48e6a241d7f60cd81ea77fd53bf",
+  "reviewed": "2026-12-30",
+  "play": "https://bloodstack.dev/bullet/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": null,
+  "assets": "CC0 for models, textures and recordings (docs/assets.md); Anton under OFL 1.1; code unlicensed",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD move, mouse look, click or Space fire, right-click scope, Esc pause, Q cycle graphics",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

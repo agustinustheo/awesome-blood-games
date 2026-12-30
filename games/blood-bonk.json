@@ -1,0 +1,25 @@
+{
+  "slug": "blood-bonk",
+  "title": "Blood Bonk!",
+  "summary": "Bonk a blood drop, hire investors and grow a tiny lab in a multiplayer incremental game that ends at a singularity finale.",
+  "kind": "blood",
+  "genre": "simulation",
+  "author": "OneNoted",
+  "repo": "OneNoted/blood-bonk",
+  "commit": "3924fd1c6590a6a2db35df9c23aa78159a265962",
+  "reviewed": "2026-12-30",
+  "play": "https://blood.notes.supply/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Pointer click or tap to bonk; keyboard events go to app.key in web/platform.js; menus are paged by the keys in src/ui/input.blood.",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

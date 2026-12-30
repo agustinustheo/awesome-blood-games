@@ -1,0 +1,25 @@
+{
+  "slug": "sun-court",
+  "title": "Sun Court",
+  "summary": "A fox lights four pads in order and jumps sweeping beams on a court by the sea, over four timed rounds.",
+  "kind": "blood",
+  "genre": "action",
+  "author": "TheOrcDev",
+  "repo": "TheOrcDev/sun-court",
+  "commit": "e1b1437cd13a0e2b20ea575d0aed16332c197f55",
+  "reviewed": "2026-12-30",
+  "play": "https://sun-court-366a0d0a0d.vercel.app",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": false,
+  "license": "MIT OR Apache-2.0",
+  "assets": "Models, sounds and music are all made by code.",
+  "fanMade": false,
+  "ai": true,
+  "controls": "WASD or arrows run; Space jumps; R restarts",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

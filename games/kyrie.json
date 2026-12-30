@@ -1,0 +1,25 @@
+{
+  "slug": "kyrie",
+  "title": "Kyrie",
+  "summary": "Dungeon crawl on dice and a board for one or two heroes, based on Mini Rogue mechanics, with a campaign and phone controllers.",
+  "kind": "blood",
+  "genre": "roguelike",
+  "author": "zwenger",
+  "repo": "zwenger/kyrie",
+  "commit": "206efa7513f15dc7a34e27e4c6a3016a67f583e4",
+  "reviewed": "2026-12-30",
+  "play": "https://zwenger.github.io/kyrie/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": null,
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": false,
+  "controls": "Mouse on the table; ? opens the guide; up to two phones join as controllers over WebRTC",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

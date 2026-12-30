@@ -1,0 +1,26 @@
+{
+  "slug": "boom-doom-in-blood",
+  "title": "BOOM (DOOM in Blood)",
+  "summary": "A DOOM source port written in Blood that plays Freedoom campaigns in the browser, with keyboard and touch controls.",
+  "kind": "blood",
+  "genre": "shooter",
+  "author": "pank-su",
+  "repo": "pank-su/boom",
+  "commit": "9118eb883f31c04aa6031e2f81eae11debf70558",
+  "reviewed": "2026-12-30",
+  "play": "https://pank-su.github.io/boom/",
+  "platforms": [
+    "browser",
+    "macos"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "GPL-2.0",
+  "assets": "not stated",
+  "fanMade": true,
+  "ai": false,
+  "controls": "WASD move, Shift run, arrow keys or mouse turn, Space or Ctrl fire, E use, 1-9 weapons, P or Esc pause, R restart (README).",
+  "notice": "",
+  "ours": false,
+  "image": null
+}

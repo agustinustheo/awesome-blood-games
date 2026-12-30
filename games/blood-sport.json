@@ -1,0 +1,25 @@
+{
+  "slug": "blood-sport",
+  "title": "Blood Sport",
+  "summary": "Boxing match fought with a fluid simulation: you are a heart with a hose. Fifteen rounds and title defence. Engine in Blood.",
+  "kind": "blood",
+  "genre": "sports",
+  "author": "nearbycoder",
+  "repo": "nearbycoder/blood-sport",
+  "commit": "01fafcd2951ed9af93169636fc39df3ce63d0fdc",
+  "reviewed": "2026-12-30",
+  "play": "https://nearbycoder.github.io/blood-sport/play/",
+  "platforms": [
+    "browser"
+  ],
+  "multiplayer": false,
+  "touch": true,
+  "license": "MIT",
+  "assets": "not stated",
+  "fanMade": false,
+  "ai": false,
+  "controls": "WASD move, hold mouse to spray, Space dash, E or right click body blow; gamepad and touch supported",
+  "notice": "",
+  "ours": false,
+  "image": null
+}
