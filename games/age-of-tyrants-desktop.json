@@ -1,16 +1,18 @@
 {
   "slug": "age-of-tyrants-desktop",
   "title": "Age of Tyrants",
-  "summary": "Run an economy through four ages, command dinosaur armies and take the islands, in a native app that you build yourself.",
+  "summary": "Run an economy through four ages, command dinosaur armies and take the islands, in a native app that is ready to download.",
   "kind": "blood",
   "genre": "strategy",
   "author": "agustinustheo",
   "repo": "agustinustheo/age-of-tyrants",
-  "commit": "8c0d3722a9ee56423d36ffcb796e87ab708b4c80",
+  "commit": "b21864d3f32e2e293503695c85686d706e0901ff",
   "reviewed": "2026-12-30",
   "play": null,
   "platforms": [
-    "macos"
+    "macos",
+    "linux",
+    "windows"
   ],
   "multiplayer": true,
   "touch": false,

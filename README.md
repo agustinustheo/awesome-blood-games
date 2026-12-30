@@ -219,7 +219,7 @@
 These have no page to play on. The link goes to the source, which has the steps.
 
 - [adrenalina](https://github.com/gek0v/adrenalina) - Windows FPS aim trainer with timed scenarios, hit scoring, accuracy stats and session history (Windows, `MIT`).
-- [Age of Tyrants](https://github.com/agustinustheo/age-of-tyrants) - Run an economy through four ages, command dinosaur armies and take the islands, in a native app that you build yourself (Mac, multiplayer, `AGPL-3.0`, by the maintainer of this list).
+- [Age of Tyrants](https://github.com/agustinustheo/age-of-tyrants) - Run an economy through four ages, command dinosaur armies and take the islands, in a native app that is ready to download (Mac, Linux, Windows, multiplayer, `AGPL-3.0`, by the maintainer of this list).
 - [Arcana](https://github.com/jmfx1/arcana) - Tarot table in Blood that draws cards from entropy, with a Major Arcana journey you win or lose by health. Optional LLM narration (Mac, terminal, `Apache-2.0`).
 - [Blood Alert](https://github.com/johnafarmer/blood-alert) - Base-building and tank war game re: skirmish and campaign missions, a map editor and matches between machines (Mac, Linux, multiplayer, made with AI, fan-made, `GPL-3.0-or-later`).
 - [Blood Moose](https://github.com/vamsikalagaturu/blood-moose) - Linux game: each subfolder is a cave and each file a monster. Beat the biggest file to win. Reads only file names and sizes (Linux, `MIT`).
