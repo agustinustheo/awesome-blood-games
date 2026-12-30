@@ -100,6 +100,31 @@
   "image": null
  },
  {
+  "slug": "age-of-tyrants-desktop",
+  "title": "Age of Tyrants",
+  "summary": "Run an economy through four ages, command dinosaur armies and take the islands, in a native app that you build yourself.",
+  "kind": "blood",
+  "genre": "strategy",
+  "author": "agustinustheo",
+  "repo": "agustinustheo/age-of-tyrants",
+  "commit": "8c0d3722a9ee56423d36ffcb796e87ab708b4c80",
+  "reviewed": "2026-12-30",
+  "play": null,
+  "platforms": [
+   "macos"
+  ],
+  "multiplayer": true,
+  "touch": false,
+  "license": "AGPL-3.0",
+  "assets": "Art CC BY-SA 4.0, sound CC0",
+  "fanMade": false,
+  "ai": false,
+  "controls": "Mouse to select and order, wheel to zoom, WASD or arrows to move the view, H for the Town Center, Space, P to pause",
+  "notice": "",
+  "ours": true,
+  "image": null
+ },
+ {
   "slug": "apogee",
   "title": "Apogee",
   "summary": "Fly a twin-fan aircraft through generated mountains to deliver mail in wind and squalls.",
