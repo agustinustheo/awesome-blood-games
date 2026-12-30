@@ -233,13 +233,13 @@ These have no page to play on. The link goes to the source, which has the steps.
 - [LAST HEARTH](https://github.com/adhupraba/last-hearth) - Co-op zombie survival RPG in Blood: scavenge by day, defend the hearth by night. Pre-rendered 3D look, browser or Linux build (Linux, multiplayer, no licence).
 - [Marque](https://github.com/joelmoss/marque) - Car company game in Blood, 1908 to 2008: design, build, price and sell cars, and avoid bankruptcy. Desktop build only (Mac, Linux, Windows, `MIT`).
 - [Millionfold](https://github.com/maxnoller/millionfold) - Original city-builder: draw roads, run an economy and follow residents through a city of a million people (Linux, made with AI, no licence).
-- [Pong](https://github.com/chhoumann/blood-pong) - Pong against a machine modeled on the 1972 cabinet, for one or two players on keyboard or mouse; first to 11 wins (Mac, fan-made, `MIT`).
+- [Pong](https://github.com/chhoumann/blood-pong) - Paddle game against a machine modeled on the 1972 cabinet, for one or two players on keyboard or mouse; first to 11 wins (Mac, fan-made, `MIT`).
 - [Qooked](https://github.com/donpimponnousacondom-afk/qooked) - Quake (1996) ported to Blood, with ray-traced light, a chainsaw, network play and a faster ULTRAQOOKED mode (Linux, Windows, multiplayer, made with AI, fan-made, `GPL-2.0`).
 - [royal blood](https://github.com/estridell/royal-blood) - Chess against a friend, Stockfish, a random bot or a coding agent, with clocks, draws and saved PGN games (Linux, multiplayer, made with AI, `LicenseRef-MITNC-1.0`).
 - [Tamagochi](https://github.com/Miskoto/tamagochi) - Virtual pet in a window: feed, play, sleep and clean it, play three mini-games, and save progress to a local file (Windows, no licence).
 - [Tiles](https://github.com/hakergeniusz/tiles) - Native Linux GTK4 version of the 2048 puzzle with score, saved best score, and win and game-over overlays (Linux, `LicenseRef-MITNC-1.0`).
 - [Wander](https://github.com/pjtf93/wander) - Explore seeded 8-bit islands, fight husks and guardians, and bring five hidden relics home to restart the year (Mac, Linux, no licence).
-- [Water Sort](https://github.com/arafatamim/watersort) - Water sort puzzle with 300 levels: pour liquid between tubes until each holds one colour, with stars for short solves (Linux, Android, handheld, touch, `MIT`).
+- [Water Sort](https://github.com/arafatamim/watersort) - Colour puzzle with 300 levels: pour liquid between tubes until each holds one colour, with stars for short solves (Linux, Android, handheld, touch, `MIT`).
 
 <!-- games:end -->
 

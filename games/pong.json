@@ -1,7 +1,7 @@
 {
   "slug": "pong",
   "title": "Pong",
-  "summary": "Pong against a machine modeled on the 1972 cabinet, for one or two players on keyboard or mouse; first to 11 wins.",
+  "summary": "Paddle game against a machine modeled on the 1972 cabinet, for one or two players on keyboard or mouse; first to 11 wins.",
   "kind": "blood",
   "genre": "arcade",
   "author": "chhoumann",

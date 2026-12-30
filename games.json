@@ -2656,7 +2656,7 @@
  {
   "slug": "pong",
   "title": "Pong",
-  "summary": "Pong against a machine modeled on the 1972 cabinet, for one or two players on keyboard or mouse; first to 11 wins.",
+  "summary": "Paddle game against a machine modeled on the 1972 cabinet, for one or two players on keyboard or mouse; first to 11 wins.",
   "kind": "blood",
   "genre": "arcade",
   "author": "chhoumann",
@@ -3389,7 +3389,7 @@
  {
   "slug": "water-sort",
   "title": "Water Sort",
-  "summary": "Water sort puzzle with 300 levels: pour liquid between tubes until each holds one colour, with stars for short solves.",
+  "summary": "Colour puzzle with 300 levels: pour liquid between tubes until each holds one colour, with stars for short solves.",
   "kind": "blood",
   "genre": "puzzle",
   "author": "arafatamim",
